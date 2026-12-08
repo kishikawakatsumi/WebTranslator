@@ -17,7 +17,7 @@
     "terser-webpack-plugin": "5.6.1",
     "webpack": "5.113.0",
     "webpack-bundle-analyzer": "5.4.3",
-    "webpack-cli": "7.3.2"
+    "webpack-cli": "7.3.3"
   },
   "dependencies": {
     "@nordhealth/components": "4.26.2",
