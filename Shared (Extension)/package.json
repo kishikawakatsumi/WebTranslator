@@ -20,7 +20,7 @@
     "webpack-cli": "7.3.3"
   },
   "dependencies": {
-    "@nordhealth/components": "4.26.2",
+    "@nordhealth/components": "5.8.0",
     "@nordhealth/css": "5.4.0",
     "@nordhealth/fonts": "3.0.5",
     "@nordhealth/icons": "3.22.1",
